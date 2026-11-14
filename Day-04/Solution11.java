@@ -40,6 +40,7 @@ public class Solution11 {
         sum=n*i+sum;
         }
         System.out.print(sum);
+         sc.close();
         /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
     }
 }

@@ -58,5 +58,6 @@ public class nine2 {
             }
         }
         System.out.println("Sum of Zig-Zag pattern is " + sum);
+        sc.close();
     }
 }

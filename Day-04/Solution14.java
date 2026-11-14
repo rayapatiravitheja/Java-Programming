@@ -57,5 +57,6 @@ public class Solution14 {
             }
     }
 }
+ sc.close();
 }
 }

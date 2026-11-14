@@ -38,6 +38,8 @@ public class Solution9 {
                 sum=i+1;
             }
         System.out.print(sum+" ");
-        }        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+        }
+        sc.close();
+        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
     }
 }

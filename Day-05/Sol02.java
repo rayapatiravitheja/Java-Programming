@@ -52,5 +52,6 @@ public class Sol02 {
             }
             System.out.println();
         }
+        sc.close();
     }
 }

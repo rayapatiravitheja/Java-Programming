@@ -54,6 +54,7 @@ public class Solution12 {
             }else{
                 System.out.println("Invalid Input");
             }
+             sc.close();
         }
         /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
 }

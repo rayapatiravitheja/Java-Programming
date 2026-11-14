@@ -55,6 +55,7 @@ public class nine1{
             }
         }
         System.out.println("Sum of boundary is "+sum);
+        sc.close();
     }
 }
 

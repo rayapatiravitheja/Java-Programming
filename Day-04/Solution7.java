@@ -35,6 +35,7 @@ public class Solution7 {
         for(int i=1;i<=a;i++){
             sum+=i;
         System.out.print(sum+" ");
-        }        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+        }    
+         sc.close();
     }
 }

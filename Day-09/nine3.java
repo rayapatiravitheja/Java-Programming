@@ -65,5 +65,6 @@ public class nine3 {
             }
             System.out.println();
         }
+        sc.close();
     }
 }

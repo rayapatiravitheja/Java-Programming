@@ -102,5 +102,6 @@ public class Sol04 {
             }
         System.out.println();
         }
+        sc.close();
     }
 }

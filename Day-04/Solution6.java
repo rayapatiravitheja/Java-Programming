@@ -53,6 +53,6 @@ public class Solution6 {
                 System.out.println("The Number "+(float)a+" is Not Automorphic Number");
             }
         }
-        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+        sc.close();
     }
 }

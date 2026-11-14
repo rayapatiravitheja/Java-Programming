@@ -34,6 +34,7 @@ public class Solution8 {
             int sum=2*i;
             System.out.print(sum+" ");
         }
+         sc.close();
         /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
     }
 }

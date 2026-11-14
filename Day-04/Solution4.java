@@ -49,6 +49,8 @@ public class Solution4 {
                 }
             System.out.println("The Factorial of "+a+" is "+mul);
 
-            }        }        
-        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+            } 
+            sc.close();
+       }        
+        
     }

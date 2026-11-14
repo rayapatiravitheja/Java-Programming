@@ -57,5 +57,6 @@ public class Solution3 {
          }else{
             System.out.println("The Given Number "+a+" and "+b+" are Not Friendly Pairs.");
          }
+         sc.close();
     }
 }

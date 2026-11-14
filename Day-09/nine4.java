@@ -56,5 +56,6 @@ public class nine4 {
         }else{
         System.out.println("Matrix is not a Sparse Matrix");
         }
+        sc.close();
     }
 }

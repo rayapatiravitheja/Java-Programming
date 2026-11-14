@@ -35,11 +35,9 @@ Sample Output 1
 
 */
 
-import java.io.*;
+//Code
+
 import java.util.*;
-import java.text.*;
-import java.math.*;
-import java.util.regex.*;
 
 public class Sol01 {
 
@@ -63,5 +61,6 @@ public class Sol01 {
         }
         System.out.println();
         }
+         sc.close();
     }
 }

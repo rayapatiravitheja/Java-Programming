@@ -66,5 +66,6 @@ public class Sol05 {
             }
             System.out.println();
         }
+        sc.close();
     }
 }

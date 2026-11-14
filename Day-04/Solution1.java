@@ -38,6 +38,6 @@ public class Solution1 {
         
         } 
         System.out.println("The sum of Range value from "+a+" to "+b+" is "+sum);
-        
+        sc.close();
     }
 }

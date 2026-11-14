@@ -53,5 +53,6 @@ public class Solution13 {
         }
         System.out.println("The treasure is in the box which has number " + second + ".");
         System.out.println("The code to open the box is " + gcd + ".");
+         sc.close();
     }
 }

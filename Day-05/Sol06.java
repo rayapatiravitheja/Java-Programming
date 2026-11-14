@@ -68,5 +68,6 @@ public class Sol06 {
             System.out.println();
             ch++;
         }
+        sc.close();
     }
 }

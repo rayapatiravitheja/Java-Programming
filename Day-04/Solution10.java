@@ -53,6 +53,7 @@ public class Solution10 {
     }else{
         System.out.print("Invalid Input");
     }
+     sc.close();
 }
 }
 

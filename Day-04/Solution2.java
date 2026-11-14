@@ -57,6 +57,7 @@ public class Solution2 {
                 System.out.printf("The Odd Sum value is %.2f",odd);
        
         }
-        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+       
+       sc.close();
     }
 }

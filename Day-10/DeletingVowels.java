@@ -1,0 +1,44 @@
+/* 
+Write a program to delete the vowels in the given string and display the string without vowels.
+
+Input Format
+
+Input consists of String1 and string2.
+
+Constraints
+
+No Constrainst
+
+Output Format
+
+Output Consists of Statements.
+
+Sample Input 0
+
+face
+Sample Output 0
+
+fc
+ */
+
+//Code
+
+import java.util.*;
+
+public class DeletingVowels {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String str = sc.nextLine();
+        String result = "";
+        for (int i = 0; i < str.length(); i++) {
+            char ch = str.charAt(i);
+            if (ch != 'a' && ch != 'e' && ch != 'i' && ch != 'o' && ch != 'u' &&
+                ch != 'A' && ch != 'E' && ch != 'I' && ch != 'O' && ch != 'U') {
+                result += ch;
+            }
+        }
+        System.out.println(result);
+
+        sc.close();
+    }
+}

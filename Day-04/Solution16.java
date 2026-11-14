@@ -34,5 +34,6 @@ public class Solution16 {
             sum+=n*i;
         }
         System.out.print(sum);
+         sc.close();
     }
 }

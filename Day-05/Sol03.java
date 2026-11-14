@@ -93,5 +93,6 @@ public class Sol03 {
             }
             System.out.println();
         }
+        sc.close();
     }
 }

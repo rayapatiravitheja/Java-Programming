@@ -74,7 +74,7 @@ public class Solution15 {
            // count++;
         }
         System.out.println("count:"+count );
-        
+         sc.close();
     }
 }
 
